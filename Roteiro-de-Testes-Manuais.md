@@ -7,7 +7,7 @@
 </head>
 <body>
     <h1> Roteiro de Testes </h1>
-   <p>Documentação e roteiro de testes manuais do site <a href="http://publicazo.insprak.com/" target="_blank">Publicazo</a> (<a href="http://publicazo.insprak.com/" target="_blank">Carolsprak</a>)com fins didáticos para o curso de Analisa de Testes de Software.</p>
+   <p>Documentação e roteiro de testes manuais do site <a href="http://publicazo.insprak.com/" target="_blank">Publicazo</a> (<a href="https://github.com/carolsprak/publicazo/wiki" target="_blank">Carolsprak</a>)com fins didáticos para o curso de Analisa de Testes de Software.</p>
    <p>
    <table border="1">
         <tr>
