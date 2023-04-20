@@ -16,7 +16,7 @@
         </tr>
         <tr>
             <td><a href="https://github.com/carolsprak/publicazo/wiki/UC001" target="_blank">UC001 - Casos de Uso</a></td>
-            <td>RT001 - Cadastrar usuário</td>
+            <td><a href="https://garcianow.atlassian.net/l/cp/xHA13qCT" target="_blank">Casos de Uso</a></td>
         </tr>
         <tr>
             <td>UC002 - Entrar no sistema</td>
