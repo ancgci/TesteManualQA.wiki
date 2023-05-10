@@ -19,36 +19,36 @@
             <td><a href="https://garcianow.atlassian.net/l/cp/xHA13qCT" target="_blank">RT001 - Casos de Uso</a></td>
         </tr>
         <tr>
-            <td>UC002 - Entrar no sistema</td>
-            <td>RT002 - Entrar no sistema</td>
+            <td><a href="https://github.com/carolsprak/publicazo/wiki/UC002" target="_blank">UC002 - Entrar no sistema</a></td>
+            <td><a href="https://garcianow.atlassian.net/l/cp/1qt1YaJ9" target="_blank">RT002 - Entrar no sistema</a></td>
         </tr>
         <tr>
-            <td>UC003 - Cadastrar anúncio</td>
-            <td>RT003 - Cadastrar anúncio</td>
+            <td><a href="https://github.com/carolsprak/publicazo/wiki/UC003" target="_blank">UC003 - Cadastrar anúncio</a></td>
+            <td><a href="https://garcianow.atlassian.net/l/cp/nL40AgdK" target="_blank">RT003 - Cadastrar anúncio</a></td>
         </tr>
         <tr>
-            <td>UC004 - Reservar um serviço</td>
-            <td>RT004 - Reservar um serviço</td>
+            <td><a href="https://github.com/carolsprak/publicazo/wiki/UC004" target="_blank">UC004 - Reservar um serviço</a></td>
+            <td><a href="https://garcianow.atlassian.net/l/cp/Majh5HVp" target="_blank">RT004 - Reservar um serviço</a></td>
         </tr>
         <tr>
-            <td>UC005 - Gerenciar serviços</td>
-            <td>RT005 - Gerenciar serviços</td>
+            <td><a href="https://github.com/carolsprak/publicazo/wiki/UC005" target="_blank">UC005 - Gerenciar serviços</a></td>
+            <td><a href="https://garcianow.atlassian.net/l/cp/kVS0Gpq6" target="_blank">RT005 - Gerenciar serviços</a></td>
         </tr>
         <tr>
-            <td>UC006 - Pesquisar serviços</td>
-            <td>RT006 - Pesquisar serviços</td>
+            <td><a href="https://github.com/carolsprak/publicazo/wiki/UC006" target="_blank">UC006 - Pesquisar serviços</a></td>
+            <td><a href="https://garcianow.atlassian.net/l/cp/5B7PrxBi" target="_blank">RT006 - Pesquisar serviços</a></td>
         </tr>
         <tr>
-            <td>UC007 - Visualizar serviço</td>
-            <td>RT007 - Visualizar serviço</td>
+            <td><a href="https://github.com/carolsprak/publicazo/wiki/UC007" target="_blank">UC007 - Visualizar serviço</a></td>
+            <td><a href="https://garcianow.atlassian.net/l/cp/y19Nw5rP" target="_blank">RT007 - Visualizar serviço</a></td>
         </tr>
         <tr>
-            <td>UC008 - Gerenciar perfil</td>
-            <td>RT008 - Gerenciar perfil</td>
+            <td><a href="https://github.com/carolsprak/publicazo/wiki/UC008" target="_blank">UC008 - Gerenciar perfil</a></td>
+            <td><a href="https://garcianow.atlassian.net/l/cp/0vcKydNc" target="_blank">RT008 - Gerenciar perfil</a></td>
         </tr>
         <tr>
-            <td>UC009 - Sair do sistema</td>
-            <td>RT009 - Sair do sistema</td>
+            <td><a href="https://github.com/carolsprak/publicazo/wiki/UC009" target="_blank">UC009 - Sair do sistema</a></td>
+            <td><a href="https://garcianow.atlassian.net/l/cp/0vcKydNc" target="_blank">RT009 - Sair do sistema</a></td>
         </tr>
     </table>
 </body>
